@@ -7,4 +7,5 @@ In-progress documentation of the Exit Survey Admin application rebuild.
 # Redevelopment
 
 * [[Use cases]]
-* [[Requirements]]
+* [[Technical requirements]]
+* [[Functional requirements]]
