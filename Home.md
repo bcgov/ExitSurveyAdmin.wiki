@@ -2,7 +2,7 @@ In-progress documentation of the Exit Survey Admin application rebuild.
 
 # Current state
 
-* [[Documentation of current state]]
+* [[ESA App: Current State]]
 
 # Redevelopment
 
