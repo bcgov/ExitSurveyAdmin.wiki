@@ -1,9 +1,9 @@
 # Logging
 
 Whenever the Exit Survey scheduled task is run, upon either success or error:
-Log the information to the database
-Send an email to all ESA app admins
-Whenever the ESA scheduled task “touches” an employee record in the ESA app database, that should be logged to the employee’s “timeline” (see below)
+* Log the information to the database
+* Send an email to all ESA app admins
+* Whenever the ESA scheduled task “touches” an employee record in the ESA app database, that should be logged to the employee’s “timeline” (see below)
 
 # ESA web app: admin user management
 
