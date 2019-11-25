@@ -1,0 +1,41 @@
+The Exit Survey Admin (ESA) application currently has the following components.
+
+# PSA exiting employee CSV
+
+The PSA exiting employee CSV file is copied daily [at what time?] to a SharePoint drive [link]. Its contents are an export from the PSA’s HR application that indicates which employees are leaving and are therefore candidates for being sent an email invitation to the exit survey app. 
+
+## Data dictionary
+
+[TBD. Describe the various columns in the exiting CSV]
+
+## File contents
+
+The CSV file will contain [all employees who are exiting this year?]. Newly-exiting employees will be added to the list. Employees who have changed (e.g. by changing their exit date) will have that data changed appropriately. [Do employees leave the list?]
+
+# Exit Survey scheduled task
+
+The Exit Survey scheduled task runs daily [at what time?]. It performs serveral sub-tasks, as described below. It is written in VBScript. The task is managed [how? Via Windows Task Scheduler?]. Currently errors are not logged.
+
+## Reconciliation
+The scheduled task will load the PSA exiting employee CSV and reconcile the data in that CSV with the data in the Exit Survey database, using the following rules:
+
+* [TBD]
+* If a user appears in the CSV who does not already exist in the Exit Survey database, create that user in the Exit Survey database.
+* If a user is no longer in the CSV who does exist in the Exit Survey database, [TBD].
+* If a user is in the CSV and their personal information (including e.g. exit date) is different from what is in the Exit Survey database, [overwrite the Exit Survey database row with the new information?].
+
+## Emailing
+
+The scheduled task will determine [how? TBD] which employees in the Exit Survey database need to be sent an email invitiation (either initial or reminder) to the CallWeb survey app. [The task will also generate links to CallWeb? IDs?] [What formatting do the emails currently have? HTML? Text?] The task will then send the emails as appropriate. Editing the text of the emails requires [changing the task code? editing some local text documents?]
+
+# Loading data from CallWeb
+
+The scheduled task will connect to CallWeb [how?] and retrieve the status of any users who have successfully completed a survey. If they have, it will update the Exit Survey database as appropriate. [Add more details on this process.]
+
+# Exit Survey database
+
+The current Exit Survey database is a single table running on Oracle. Each row in the table is an exited employee (since 2006). The rows are created by the scheduled task.
+
+## Data dictionary
+
+[TBD]
