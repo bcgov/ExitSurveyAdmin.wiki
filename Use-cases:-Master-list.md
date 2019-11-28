@@ -1,6 +1,6 @@
 ### User management
 
-* Add an admin user
+* [[Add an admin user|Use cases: User management#add-an-admin-user]]
 * Remove an admin user
 
 ### Configuration management
