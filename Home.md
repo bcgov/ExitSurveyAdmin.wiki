@@ -6,6 +6,6 @@ In-progress documentation of the Exit Survey Admin application rebuild.
 
 # Redevelopment
 
-* [[Use cases: Master list]]
+* [[Use cases|Use cases: Master list]]
 * [[Technical requirements]]
 * [[Functional requirements]]
