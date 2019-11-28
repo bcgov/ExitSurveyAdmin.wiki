@@ -67,3 +67,25 @@
 ## Reconcile PSA CSV with ESA database
 
 ## Retrieve survey completion status
+
+## Configure scheduled data import from CSV file
+
+## Configure automated queries
+
+## Monitor data import process
+
+## Configure scheduled email process
+
+## Manually run scheduled email process
+
+## Monitor email interactions with survey invitees
+
+# ESA application automated tasks
+
+## Store population exit data in database
+
+## 
+
+## Receive exit survey results
+
+## Monitor receipt of completed survey results
