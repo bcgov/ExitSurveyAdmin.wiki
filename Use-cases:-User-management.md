@@ -1,5 +1,8 @@
 # User management
 
+* [Add an admin user](#add-an-admin-user)
+* [Remove an admin user](#remove-an-admin-user)
+
 ## Add an admin user
 
 ### Flow
@@ -51,49 +54,3 @@
 * We assume that the list of all admins in the system is short enough that we don't need to worry about such things as pagination.
 * A user should not be able to revoke their own access.
 * If there are only two admin users left in the system (i.e. the currently-logged-in user and one other), the last-but-one user cannot be removed. (This helps prevent the logged-in user from locking out everyone else but their own account.)
-
-
-# Configuration management
-
-## Edit email schedule
-
-## Edit email template
-
-## Configure scheduled data import from CSV file
-
-## Configure automated queries
-
-## Configure scheduled email process
-
-
-# Target population actions
-
-## View exiting employee status
-
-## Edit exiting employee data
-
-## Export exiting employee data
-
-## Manually email an exiting employee [?]
-
-## Retrieve survey completion status
-
-
-# Monitoring / health checks
-
-## Monitor CSV data import process
-
-## Monitor CallWeb data import process
-
-## Monitor email interactions with survey invitees
-
-## Manually run scheduled email process
-
-
-# Automated tasks
-
-## Store population exit data in database
-
-## Reconcile PSA CSV with ESA database
-
-## Receive exit survey results
