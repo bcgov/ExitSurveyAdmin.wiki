@@ -1,4 +1,4 @@
-# ESA web application admin tasks
+# User management
 
 ## Add an admin user
 
@@ -52,6 +52,22 @@
 * A user should not be able to revoke their own access.
 * If there are only two admin users left in the system (i.e. the currently-logged-in user and one other), the last-but-one user cannot be removed. (This helps prevent the logged-in user from locking out everyone else but their own account.)
 
+
+# Configuration management
+
+## Edit email schedule
+
+## Edit email template
+
+## Configure scheduled data import from CSV file
+
+## Configure automated queries
+
+## Configure scheduled email process
+
+
+# Target population actions
+
 ## View exiting employee status
 
 ## Edit exiting employee data
@@ -60,32 +76,24 @@
 
 ## Manually email an exiting employee [?]
 
-## Edit email template
-
-## Edit email schedule
-
-## Reconcile PSA CSV with ESA database
-
 ## Retrieve survey completion status
 
-## Configure scheduled data import from CSV file
 
-## Configure automated queries
+# Monitoring / health checks
 
-## Monitor data import process
+## Monitor CSV data import process
 
-## Configure scheduled email process
-
-## Manually run scheduled email process
+## Monitor CallWeb data import process
 
 ## Monitor email interactions with survey invitees
 
-# ESA application automated tasks
+## Manually run scheduled email process
+
+
+# Automated tasks
 
 ## Store population exit data in database
 
-## 
+## Reconcile PSA CSV with ESA database
 
 ## Receive exit survey results
-
-## Monitor receipt of completed survey results
