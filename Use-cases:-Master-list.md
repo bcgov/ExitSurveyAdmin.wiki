@@ -3,7 +3,7 @@
 * [[Add an admin user|Use cases: User management#add-an-admin-user]]
 * [[Remove an admin user|Use cases: User management#remove-an-admin-user]]
 
-### Configuration management
+### [[Configuration management|Use cases: Configuration management]]
 
 * Edit email schedule
 * Edit email template
@@ -11,21 +11,21 @@
 * Configure automated queries
 * Configure scheduled email process
 
-### Target population actions
+### [[Target population actions|Use cases: Target population actions]]
 
 * View exiting employee status
 * Edit exiting employee data
 * Export exiting employee data
 * Manually email an exiting employee [?]
 
-### Monitoring / health checks
+### [[Monitoring and health checks|Use cases: Monitoring and health checks]]
 
 * Monitor CSV data import process
 * Monitor CallWeb data import process
 * Monitor email interactions with survey invitees
 * Manually run scheduled email process
 
-### Scheduled tasks
+### [[Scheduled tasks|Use cases: Scheduled tasks]]
 
 * Store population exit data in database
 * Reconcile PSA CSV with ESA database
