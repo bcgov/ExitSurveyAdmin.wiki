@@ -13,10 +13,12 @@
 
 ### [[Target population actions|Use cases: Target population actions]]
 
-* View exiting employee status
-* Edit exiting employee data
-* Export exiting employee data
-* Manually email an exiting employee [?]
+* [[View exiting employee list|Use cases: Target population actions#View-exiting-employee-list]]
+* [[View exiting employee status detail|Use cases: Target population actions#View-exiting-employee-status-detail]]
+* [[Edit exiting employee data|Use cases: Target population actions#Edit-exiting-employee-data]]
+* [[Add a comment to an employee status|Use cases: Target population actions#Add-a-comment-to-an-employee-status]]
+* [[Export exiting employee data|Use cases: Target population actions#Export-exiting-employee-data]]
+* [[Manually email an exiting employee|Use cases: Target population actions#Manually-email-an-exiting-employee]]
 
 ### [[Monitoring and health checks|Use cases: Monitoring and health checks]]
 
