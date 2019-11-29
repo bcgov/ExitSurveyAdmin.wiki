@@ -76,9 +76,35 @@ The admin user is logged in to the ESA configuration interface ([see use case](#
 
 ### Observations / assumptions
 
-* We will probably want to send text emails as it is vastly simpler to edit these templates.
+* We will probably want to send text emails as it is vastly simpler to edit these templates. However, if the “frame” of an HTML templste
 
 
 ## Configure scheduled data import from CSV file
+
+### Pre-conditions
+
+The admin user is logged in to the ESA configuration interface ([see use case](#Log-in-to-the-ESA-configuration-interface)).
+
+### Flow
+
+[What configuration needs to be done here?]
+
 ## Configure automated queries
+
+### Pre-conditions
+
+The admin user is logged in to the ESA configuration interface ([see use case](#Log-in-to-the-ESA-configuration-interface)).
+
+### Flow
+
+[What configuration needs to be done here?]
+
 ## Configure scheduled email process
+
+### Pre-conditions
+
+The admin user is logged in to the ESA configuration interface ([see use case](#Log-in-to-the-ESA-configuration-interface)).
+
+### Flow
+
+[What configuration needs to be done here?]
