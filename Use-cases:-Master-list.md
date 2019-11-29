@@ -5,11 +5,11 @@
 
 ### [[Configuration management|Use cases: Configuration management]]
 
-* Edit email schedule
-* Edit email template
-* Configure scheduled data import from CSV file
-* Configure automated queries
-* Configure scheduled email process
+* [[Edit email schedule|Use cases: Configuration management#Edit-email-schedule]]
+* [[Edit email template|Use cases: Configuration management#Edit-email-template]]
+* [[Configure scheduled data import from CSV file|Use cases: Configuration management#Configure-scheduled-data-import-from-CSV]]
+* [[Configure automated queries|Use cases: Configuration management#Configure-automated-queries]]
+* [[Configure scheduled email process|Use cases: Configuration management#Configure-scheduled-email process]]
 
 ### [[Target population actions|Use cases: Target population actions]]
 
