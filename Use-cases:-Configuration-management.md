@@ -1,4 +1,11 @@
-# Configuration management
+### Configuration management
+
+* [Log in to the ESA configuration interface](#log-in-to-the-ESA-configuration-interface)
+* [Edit email schedule](#edit-email-schedule)
+* [Edit email template](#edit-email-template)
+* [Configure scheduled data import from CSV](#configure-scheduled-data-import-from-CSV)
+* [Configure automated queries](#configure-automated-queries)
+* [Configure scheduled email process](#configure-scheduled-email-process)
 
 ## Log in to the ESA configuration interface
 
@@ -79,7 +86,7 @@ The admin user is logged in to the ESA configuration interface ([see use case](#
 * We will probably want to send text emails as it is vastly simpler to edit these templates. However, if the “frame” of an HTML templste
 
 
-## Configure scheduled data import from CSV file
+## Configure scheduled data import from CSV
 
 ### Pre-conditions
 
@@ -88,6 +95,7 @@ The admin user is logged in to the ESA configuration interface ([see use case](#
 ### Flow
 
 [What configuration needs to be done here?]
+
 
 ## Configure automated queries
 
