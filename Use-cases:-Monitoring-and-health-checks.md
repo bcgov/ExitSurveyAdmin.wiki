@@ -1,7 +1,7 @@
 ### Monitoring / health checks
 
-* Monitor scheduled tasks
-* Manually run scheduled email process
+* [Monitor scheduled tasks](#monitor-scheduled-tasks)
+* [Manually run scheduled email process](#manually-run-scheduled-email-process)
 
 ## Monitor scheduled task status
 
@@ -19,3 +19,5 @@ An admin user is logged in [link to use case].
 
 * How will we store this in the database?
 * Do we want a separate detail screen, or an in-line expansion ability?
+
+## Manually run scheduled email process
