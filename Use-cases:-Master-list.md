@@ -22,10 +22,8 @@
 
 ### [[Monitoring and health checks|Use cases: Monitoring and health checks]]
 
-* Monitor CSV data import process
-* Monitor CallWeb data import process
-* Monitor email interactions with survey invitees
-* Manually run scheduled email process
+* [[Monitor scheduled tasks|Use cases: Monitoring and health checks#monitor-scheduled-tasks]]
+* [[Manually run scheduled email process|Use cases: Monitoring and health checks#manually-run-scheduled-email-process]]
 
 ### [[Scheduled tasks|Use cases: Scheduled tasks]]
 
