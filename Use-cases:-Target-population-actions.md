@@ -1,11 +1,11 @@
 ### Target population actions
 
-* View exiting employee list
-* View exiting employee status detail
-* Edit exiting employee data
-* Add a comment to an employee status
-* Export exiting employee data
-* Manually email an exiting employee [?]
+* [View exiting employee list](View-exiting-employee-list)
+* [View exiting employee status detail](View-exiting-employee-status-detail)
+* [Edit exiting employee data](Edit-exiting-employee-data)
+* [Add a comment to an employee status](Add-a-comment-to-an-employee-status)
+* [Export exiting employee data](Export-exiting-employee-data)
+* [Manually email an exiting employee](Manually-email-an-exiting-employee)
 
 ## View exiting employee list
 
@@ -81,3 +81,9 @@ An admin user is logged in to the ESA web app. [Insert link to use case]
 * We could have some pre-set searches or filters based on the most common use cases.
 * This should probably be the default view when a user logs in.
 * The API methods should be responsible for saving the log entries — not the client interface.
+
+## Add a comment to an employee status
+
+## Export exiting employee data
+
+## Manually email an exiting employee
