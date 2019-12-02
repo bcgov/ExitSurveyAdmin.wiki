@@ -5,8 +5,8 @@ The Exit Survey Admin (ESA) application currently has the following components.
 The PSA exiting employee CSV file is copied daily [at what time?] to a SharePoint drive [link]. Its contents are an export from the PSA’s HR application that indicates which employees are leaving and are therefore candidates for being sent an email invitation to the exit survey app. 
 
 ## Data dictionary
-* [[Exiting employee information]] as provided by the employer
-* [[Additional information]] recorded
+A [[CSV from the PSA]] imported daily records the Exiting employee information.
+[[Additional information for the Exit Survey]] is used to manage the [[Exit Survey workflow]].
 
 ## File contents
 
