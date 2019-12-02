@@ -7,11 +7,12 @@
 * [Export exiting employee data](Export-exiting-employee-data)
 * [Manually email an exiting employee](Manually-email-an-exiting-employee)
 
+
 ## View exiting employee list
 
 ### Pre-conditions
 
-An admin user is logged in to the ESA web app. [Insert link to use case]
+The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
 
 ### Flow
 
@@ -33,7 +34,7 @@ An admin user is logged in to the ESA web app. [Insert link to use case]
 
 ### Pre-conditions
 
-An admin user is logged in to the ESA web app. [Insert link to use case]
+The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
 
 ### Flow
 
@@ -55,7 +56,7 @@ An admin user is logged in to the ESA web app. [Insert link to use case]
 
 ### Pre-conditions
 
-An admin user is logged in to the ESA web app. [Insert link to use case]
+The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
 
 ### Flow
 
@@ -82,8 +83,23 @@ An admin user is logged in to the ESA web app. [Insert link to use case]
 * This should probably be the default view when a user logs in.
 * The API methods should be responsible for saving the log entries — not the client interface.
 
+
 ## Add a comment to an employee status
+
+### Pre-conditions
+
+The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
+
 
 ## Export exiting employee data
 
+### Pre-conditions
+
+The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
+
+
 ## Manually email an exiting employee
+
+### Pre-conditions
+
+The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
