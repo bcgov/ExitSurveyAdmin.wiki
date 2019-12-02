@@ -83,7 +83,7 @@ The current user has successfully [[logged in to the ESA web interface|Use cases
 
 ### Flow
 
-[What configuration needs to be done here?]
+[For discussion: What configuration needs to be done here?]
 
 
 ## Configure automated queries
@@ -94,7 +94,7 @@ The current user has successfully [[logged in to the ESA web interface|Use cases
 
 ### Flow
 
-[What configuration needs to be done here?]
+[For discussion: What configuration needs to be done here?]
 
 
 ## Configure scheduled email process
@@ -105,4 +105,4 @@ The current user has successfully [[logged in to the ESA web interface|Use cases
 
 ### Flow
 
-[What configuration needs to be done here?]
+[For discussion: What configuration needs to be done here?]
