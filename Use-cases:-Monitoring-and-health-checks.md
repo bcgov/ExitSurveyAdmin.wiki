@@ -7,7 +7,7 @@
 
 ### Pre-conditions
 
-An admin user is logged in [link to use case].
+The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
 
 ### Flow
 
@@ -21,3 +21,11 @@ An admin user is logged in [link to use case].
 * Do we want a separate detail screen, or an in-line expansion ability?
 
 ## Manually run scheduled email process
+
+### Pre-conditions
+
+The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
+
+### Flow
+
+[To be added]
