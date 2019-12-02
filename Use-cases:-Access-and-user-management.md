@@ -1,7 +1,10 @@
-# User management
+# Access and user management
 
+* [Log in to the ESA web app](#log-in-to-the-esa-web-app)
 * [Add an admin user](#add-an-admin-user)
 * [Remove an admin user](#remove-an-admin-user)
+
+## Log in to the ESA web app
 
 ## Add an admin user
 
