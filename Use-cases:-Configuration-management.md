@@ -7,16 +7,16 @@
 * [Configure automated queries](#configure-automated-queries)
 * [Configure scheduled email process](#configure-scheduled-email-process)
 
+
 ## Log in to the ESA configuration interface
+
+### Pre-conditions
+
+An admin user is logged in to the ESA web app (see use case).
 
 ### Flow
 
-1. An **admin user** logs in to the ESA web interface.
-2. The user navigates to the ESA configuration interface.
-
-### Post-conditions
-
-The admin user is now logged in and ready to perform ESA configuration actions.
+1. The user navigates to the ESA configuration interface.
 
 
 ## Edit email schedule
