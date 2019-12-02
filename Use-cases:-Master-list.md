@@ -1,5 +1,6 @@
 ### [[Access and user management|Use cases: Access and user management]]
 
+* [[Log in to the ESA web app|Use cases: Access and user management#log-in-to-the-esa-web-app]]
 * [[Add an admin user|Use cases: Access and user management#add-an-admin-user]]
 * [[Remove an admin user|Use cases: Access and user management#remove-an-admin-user]]
 
