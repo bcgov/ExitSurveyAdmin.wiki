@@ -1,11 +1,11 @@
 ### Target population actions
 
-* [View exiting employee list](View-exiting-employee-list)
-* [View exiting employee status detail](View-exiting-employee-status-detail)
-* [Edit exiting employee data](Edit-exiting-employee-data)
-* [Add a comment to an employee status](Add-a-comment-to-an-employee-status)
-* [Export exiting employee data](Export-exiting-employee-data)
-* [Manually email an exiting employee](Manually-email-an-exiting-employee)
+* [View exiting employee list](#View-exiting-employee-list)
+* [View exiting employee status detail](#View-exiting-employee-status-detail)
+* [Edit exiting employee data](#Edit-exiting-employee-data)
+* [Add a comment to an employee status](#Add-a-comment-to-an-employee-status)
+* [Export exiting employee data](#Export-exiting-employee-data)
+* [Manually email an exiting employee](#Manually-email-an-exiting-employee)
 
 
 ## View exiting employee list
