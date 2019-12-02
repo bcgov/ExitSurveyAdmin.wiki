@@ -24,7 +24,7 @@
 ### [[Monitoring and health checks|Use cases: Monitoring and health checks]]
 
 * [[Monitor scheduled tasks|Use cases: Monitoring and health checks#monitor-scheduled-tasks]]
-* [[Manually run scheduled email process|Use cases: Monitoring and health checks#manually-run-scheduled-process]]
+* [[Manually run scheduled process|Use cases: Monitoring and health checks#manually-run-scheduled-process]]
 
 ### [[Scheduled tasks|Use cases: Scheduled tasks]]
 
