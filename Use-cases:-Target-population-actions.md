@@ -135,4 +135,17 @@ The current user has successfully [[logged in to the ESA web interface|Use cases
 
 ### Flow
 
-[To be added.]
+1. From the [employee detail page](#View-exiting-employee-status-detail) (described above) for the employee they would like to email, the user selects the "Email user" action.
+2. The user is presented with a list of the possible types of email they can send.
+3. The user selects the action corresponding to the kind of email they would like to send.
+4. The system sends the email.
+5. The system shows a success message and returns the user to the employee detai page.
+
+### Post-conditions
+
+* The email has been sent to the exiting employee in question.
+* The email has been logged, just as if it had been sent via the scheduled task [link].
+
+### Questions
+
+* What are the various kinds of emails?
