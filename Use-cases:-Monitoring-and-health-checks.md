@@ -1,7 +1,7 @@
 ### Monitoring / health checks
 
 * [Monitor scheduled tasks](#monitor-scheduled-tasks)
-* [Manually run scheduled email process](#manually-run-scheduled-email-process)
+* [Manually run scheduled process](#manually-run-scheduled-process)
 
 ## Monitor scheduled task status
 
@@ -20,7 +20,8 @@ The current user has successfully [[logged in to the ESA web interface|Use cases
 * How will we store this in the database?
 * Do we want a separate detail screen, or an in-line expansion ability?
 
-## Manually run scheduled email process
+
+## Manually run scheduled process
 
 ### Pre-conditions
 
@@ -28,4 +29,21 @@ The current user has successfully [[logged in to the ESA web interface|Use cases
 
 ### Flow
 
-[To be added]
+1. The user selects the "Manually run scheduled task" action.
+2. The user is presented with a list of the three main scheduled task actions (parse CSV, send emails, load CallWeb data [links]), as well as a "Run all" action.
+3. The user selects one of these actions to run.
+4. The app runs the action, and logs results as normal.
+5. The interface shows the outcome of the action (success / warning / failure).
+6. The user can choose to re-run the action.
+
+### Post-conditions
+
+The action has been run as if it had been scheduled, and any side-effects (such as logging) have occurred.
+
+### Questions
+
+* Do we want the user to be able to run just portions of the task?
+
+### Observations / assumptions
+
+* To the extent possible, we will want to print the status of the action to screen, especially if it takes a while.
