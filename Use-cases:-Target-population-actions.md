@@ -90,6 +90,10 @@ The current user has successfully [[logged in to the ESA web interface|Use cases
 
 The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
 
+### Flow
+
+[To be added.]
+
 
 ## Export exiting employee data
 
@@ -97,9 +101,17 @@ The current user has successfully [[logged in to the ESA web interface|Use cases
 
 The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
 
+### Flow
+
+[To be added.]
+
 
 ## Manually email an exiting employee
 
 ### Pre-conditions
 
 The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
+
+### Flow
+
+[To be added.]
