@@ -42,7 +42,7 @@ The action has been run as if it had been scheduled, and any side-effects (such 
 
 ### Questions
 
-* Do we want the user to be able to run just portions of the task?
+* Confirm: do we want the user to be able to run just portions of the task?
 
 ### Observations / assumptions
 
