@@ -1,7 +1,7 @@
-### [[User management|Use cases: User management]]
+### [[Access and user management|Use cases: Access and user management]]
 
-* [[Add an admin user|Use cases: User management#add-an-admin-user]]
-* [[Remove an admin user|Use cases: User management#remove-an-admin-user]]
+* [[Add an admin user|Use cases: Access and user management#add-an-admin-user]]
+* [[Remove an admin user|Use cases: Access and user management#remove-an-admin-user]]
 
 ### [[Configuration management|Use cases: Configuration management]]
 
