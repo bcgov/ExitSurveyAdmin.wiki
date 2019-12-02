@@ -6,6 +6,28 @@
 
 ## Log in to the ESA web app
 
+### Flow
+
+1. The user navigates to the ESA web app via their browser.
+2. The user is presented with a login screen.
+3. The user enters their login credentials.
+4a. If the credentials are incorrect, an error message is displayed and the user may return to step 3.
+4b. If the credentials are correct, the app checks if the user is an admin user.
+5a. If the user is not an admin user, they are presented with a screen where they are told how to request access.
+5b. If the user is an admin user, they are brought to the ESA web app homepage.
+
+### Post-conditions
+
+If the flow above has been successfully completed, the user is now logged-in and ready to use the ESA web app.
+
+### Questions
+
+* What credentials are required?
+* Is there already a standard login screen?
+* Is there SSO for government apps?
+* What are best practices here for BC government apps?
+
+
 ## Add an admin user
 
 ### Flow
