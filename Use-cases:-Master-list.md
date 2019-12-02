@@ -28,6 +28,6 @@
 
 ### [[Scheduled tasks|Use cases: Scheduled tasks]]
 
-* [[Store population exit data in database|Use cases: Scheduled tasks#store-population-exit-data-in-database]] [In progress]
-* [[Reconcile PSA CSV with ESA database|Use cases: Scheduled tasks#reconcile-psa-csv-with-esa-database]] [In progress]
-* [[Receive exit survey results|Use cases: Scheduled tasks#receive-exit-survey-results]] [In progress]
+* [[Store population exit data in database|Use cases: Scheduled tasks#store-population-exit-data-in-database]]
+* [[Reconcile PSA CSV with ESA database|Use cases: Scheduled tasks#reconcile-psa-csv-with-esa-database]]
+* [[Receive exit survey results|Use cases: Scheduled tasks#receive-exit-survey-results]]
