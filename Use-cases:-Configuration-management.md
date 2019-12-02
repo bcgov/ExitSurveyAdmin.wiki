@@ -8,22 +8,11 @@
 * [Configure scheduled email process](#configure-scheduled-email-process)
 
 
-## Log in to the ESA configuration interface
-
-### Pre-conditions
-
-An admin user is logged in to the ESA web app (see use case).
-
-### Flow
-
-1. The user navigates to the ESA configuration interface.
-
-
 ## Edit email schedule
 
 ### Pre-conditions
 
-The admin user is logged in to the ESA configuration interface ([see use case](#Log-in-to-the-ESA-configuration-interface)).
+The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
 
 ### Flow
 
@@ -53,7 +42,7 @@ The admin user is logged in to the ESA configuration interface ([see use case](#
 
 ### Pre-conditions
 
-The admin user is logged in to the ESA configuration interface ([see use case](#Log-in-to-the-ESA-configuration-interface)).
+The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
 
 ### Flow
 
@@ -90,7 +79,7 @@ The admin user is logged in to the ESA configuration interface ([see use case](#
 
 ### Pre-conditions
 
-The admin user is logged in to the ESA configuration interface ([see use case](#Log-in-to-the-ESA-configuration-interface)).
+The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
 
 ### Flow
 
@@ -101,17 +90,18 @@ The admin user is logged in to the ESA configuration interface ([see use case](#
 
 ### Pre-conditions
 
-The admin user is logged in to the ESA configuration interface ([see use case](#Log-in-to-the-ESA-configuration-interface)).
+The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
 
 ### Flow
 
 [What configuration needs to be done here?]
 
+
 ## Configure scheduled email process
 
 ### Pre-conditions
 
-The admin user is logged in to the ESA configuration interface ([see use case](#Log-in-to-the-ESA-configuration-interface)).
+The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
 
 ### Flow
 
