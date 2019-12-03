@@ -14,7 +14,15 @@ The CSV file will contain [all employees who are exiting this year?]. Newly-exit
 
 # Exit Survey scheduled task
 
-The Exit Survey scheduled task runs daily [at what time?]. It performs serveral sub-tasks, as described below. It is written in VBScript. The task is managed [how? Via Windows Task Scheduler?]. Currently errors are not logged.
+The Exit Survey import scheduled task runs Monday through Friday at 10:32am. It performs serveral sub-tasks, as described below. It is written in VB6. The task is run by Windows Task Scheduler.
+
+Currently the import process logs
+* Constants - settings used by the import
+* Duplicates - [define]
+* Errors - any errors encountered
+* Mail - who was sent an initial, reminder 1 or reminder 2 emails
+* Status - is a trace of the state and actions taken during the execution.  There is some duplication with other logs.
+The logs are only accessible to the host administrators.
 
 ## Reconciliation
 The scheduled task will load the PSA exiting employee CSV and reconcile the data in that CSV with the data in the Exit Survey database, using the following rules:
