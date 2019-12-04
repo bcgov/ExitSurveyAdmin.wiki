@@ -1,6 +1,5 @@
 ### Configuration management
 
-* [Log in to the ESA configuration interface](#log-in-to-the-ESA-configuration-interface)
 * [Edit email schedule](#edit-email-schedule)
 * [Edit email template](#edit-email-template)
 * [Configure scheduled data import from CSV](#configure-scheduled-data-import-from-CSV)
