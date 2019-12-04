@@ -42,17 +42,58 @@
 * What if we want to add a variable someday? Should there be some automatic mapping of the variables to database columns? (Is this risky?) How would we do it?
 * We will probably want to send text emails as it is vastly simpler to edit these templates. However, if the “frame” of an HTML template is used, that could allow us to simply inject the content.
 
-
 ### [Configure scheduled data import from CSV](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases:-Configuration-management#configure-scheduled-data-import-from-csv)
 
 * What configuration needs to be done here?
-
 
 ### [Configure automated queries](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases:-Configuration-management#configure-automated-queries)
 
 * What configuration needs to be done here?
 
-
 ### [Configure scheduled email process](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases:-Configuration-management#configure-scheduled-email-process)
 
 * What configuration needs to be done here?
+
+# Target population actions
+
+### View exiting employee list
+
+* How many users per page if we paginate?
+* What are the default filters we want, if any?
+* We could have some pre-set searches or filters based on the most common use cases.
+* This should probably be the default view when a user logs in.
+
+
+### Export exiting employee data
+
+* Which fields do we want to export?
+* Should the field list be configurable?
+* Do we want to provide the user with any kind of metadata on the export? If so, how to package with the CSV, if at all?
+    * Or do we want to perhaps send an email that might contain the metadata, with the CSV file as an attachment?
+* We may want to have some reports be pre-defined and ready for export.
+
+
+### View exiting employee status detail
+
+* Do we want users each on their own page, or inline like in the current app?
+* In the current app, all these fields are visible but are separated into tabs. Is this desirable?
+* What are “relevant” fields?
+* We should show a timeline of actions performed on the user (data imported, emails sent, etc.)
+
+
+### Edit exiting employee detail
+
+* Which fields are editable?
+* We could have some pre-set searches or filters based on the most common use cases.
+* This should probably be the default view when a user logs in.
+* The API methods should be responsible for saving the log entries — not the client interface.
+
+
+### Add a comment to an employee status
+
+* Maybe this should just be rolled in to the "Edit detail" use case above?
+
+
+### Manually email an exiting employee
+
+* What are the various kinds of emails?
