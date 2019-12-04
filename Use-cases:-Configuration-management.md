@@ -71,7 +71,7 @@ The current user has successfully [[logged in to the ESA web interface|Use cases
 
 ### Observations / assumptions
 
-* We will probably want to send text emails as it is vastly simpler to edit these templates. However, if the “frame” of an HTML templste
+* We will probably want to send text emails as it is vastly simpler to edit these templates. However, if the “frame” of an HTML template is used, that could allow us to simply inject the content.
 
 
 ## Configure scheduled data import from CSV
