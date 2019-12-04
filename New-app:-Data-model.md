@@ -1,0 +1,69 @@
+**Notes**
+
+In-progress data model for the new system.
+
+🔑 indicates the primary key for a table  
+🔗 indicates a foreign key to another table
+
+# User
+
+### Motivation
+
+The users who can **access the ESA web app**. **Not** the actual exiting employees.
+
+### Notes
+
+* Anyone in this table can access the app. If a user is not in this table, they cannot access the app.
+* Every time the user logs in, we will change their `Email`, `Name`, and  `LastUpdateDate` if necessary, as well as update the `LastLoginDate` field.
+
+### Fields
+
+| Field | Type | Comments |
+| :-- | :-- | :-- |
+| 🔑 EmployeeId | String | 6-digit employee ID |
+| Email | String | |
+| Name | String | |
+| CreateDate | Date | Date user was created in this table |
+| LastUpdateDate | Date | Date user was last updated (e.g. name change) |
+| LastLoginDate | Date | Date user last logged in |
+
+# Employee
+
+### Motivation
+
+An exiting employee whose survey status needs to be maintained.
+
+### Notes
+
+### Fields
+
+| Field | Type | Comments |
+| :-- | :-- | :-- |
+| 🔑 EmployeeId | String | 6-digit employee ID |
+| Email | String | |
+| Name | String | |
+| ... | ... | [More fields to come] |
+| Status | Enum | The employee status [enumeration to come] |
+| CreateDate | Date | Date employee was created in this table |
+| LastUpdateDate | Date | Date employee was last updated |
+
+# EmployeeTimelineEntry
+
+### Motivation
+
+A record of all the actions that have occurred to an employee.
+
+### Notes
+
+* We might want to keep track of the individual fields that were updated, as well as their old and new values. If we do, we probably want to use a separate attribute table to do so. However, this might not be in scope.
+
+### Fields
+
+| Field | Type | Comments |
+| :-- | :-- | :-- |
+| 🔑 ID | Long | Primary key for the entry |
+| 🔗 EmployeeId | String | FK to the [`Employee`](#employee) table |
+| ActionType | Enum | The type of action that occurred [enumeration to come] |
+| Comment | String | The comment associated with the action (system-generated in most cases) |
+| CreateDate | Date | |
+
