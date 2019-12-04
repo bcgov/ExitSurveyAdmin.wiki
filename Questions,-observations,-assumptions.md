@@ -1,8 +1,10 @@
 # Existing system
 
-* Is the [`EmplID`](https://github.com/bcgov/ExitSurveyAdmin/wiki/CSV-from-the-PSA) consistent for the same person across different employment periods?
-* Which of the [dates](https://github.com/bcgov/ExitSurveyAdmin/wiki/CSV-from-the-PSA) (`Last Day Worked`, `Effdt`) is used to generate the email timings?
-* What is the manual [mailing list export](https://github.com/bcgov/ExitSurveyAdmin/wiki/Exit-Survey-workflow)?
+* **Is the [`EmplID`](https://github.com/bcgov/ExitSurveyAdmin/wiki/CSV-from-the-PSA) consistent for the same person across different employment periods?**
+* **Which of the [dates](https://github.com/bcgov/ExitSurveyAdmin/wiki/CSV-from-the-PSA) (`Last Day Worked`, `Effdt`) is used to generate the email timings?**
+* **What is the manual [mailing list export](https://github.com/bcgov/ExitSurveyAdmin/wiki/Exit-Survey-workflow)?**
+* **How does the CSV change from day to day?**
+* **How is [reconciliation](https://github.com/bcgov/ExitSurveyAdmin/wiki/Current-state#reconciliation) done?**
 
 # Access and user management
 
