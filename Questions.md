@@ -56,7 +56,7 @@
 
 # Target population actions
 
-### View exiting employee list
+### [View exiting employee list](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Target-population-actions#questions)
 
 * How many users per page if we paginate?
 * What are the default filters we want, if any?
@@ -64,7 +64,7 @@
 * This should probably be the default view when a user logs in.
 
 
-### Export exiting employee data
+### [Export exiting employee data](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Target-population-actions#questions-1)
 
 * Which fields do we want to export?
 * Should the field list be configurable?
@@ -73,7 +73,7 @@
 * We may want to have some reports be pre-defined and ready for export.
 
 
-### View exiting employee status detail
+### [View exiting employee status detail](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Target-population-actions#questions-2)
 
 * Do we want users each on their own page, or inline like in the current app?
 * In the current app, all these fields are visible but are separated into tabs. Is this desirable?
@@ -81,7 +81,7 @@
 * We should show a timeline of actions performed on the user (data imported, emails sent, etc.)
 
 
-### Edit exiting employee detail
+### [Edit exiting employee detail](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Target-population-actions#questions-3)
 
 * Which fields are editable?
 * We could have some pre-set searches or filters based on the most common use cases.
@@ -89,11 +89,42 @@
 * The API methods should be responsible for saving the log entries — not the client interface.
 
 
-### Add a comment to an employee status
+### [Add a comment to an employee status](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Target-population-actions#questions-4)
 
 * Maybe this should just be rolled in to the "Edit detail" use case above?
 
 
-### Manually email an exiting employee
+### [Manually email an exiting employee](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Target-population-actions#questions-5)
 
 * What are the various kinds of emails?
+
+# Monitoring / health checks
+
+### [Monitor scheduled task status](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Monitoring-and-health-checks#questions)
+
+* How will we store this in the database?
+* Do we want a separate detail screen, or an in-line expansion ability?
+
+### [Manually run scheduled process](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Monitoring-and-health-checks#questions-1)
+
+* Confirm: do we want the user to be able to run just portions of the task?
+* To the extent possible, we will want to print the status of the action to screen, especially if it takes a while.
+
+# Scheduled tasks
+
+### [Reconcile PSA CSV with ESA database](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Scheduled-tasks#questions)
+
+* What will the scheduler be?
+* We need a detailed description of the reconciliation process and how it works.
+* Do we want to save the raw, un-parsed contents of the CSV to the database at all? (For debugging or tracking purposes?)
+
+
+### [Send email to exiting employees](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Scheduled-tasks#questions-1)
+
+* What kinds of emails do we need to send?
+* What kind of success modes can we log? Certainly we can log that the email was sent... but what about bouncebacks, etc.? Can we access this data?
+
+
+### [Receive exit survey results](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Scheduled-tasks#questions-2)
+
+* What indicates that a survey is complete?
