@@ -102,8 +102,6 @@ The current user has successfully [[logged in to the ESA web interface|Use cases
 
 ### Observations / assumptions
 
-* We could have some pre-set searches or filters based on the most common use cases.
-* This should probably be the default view when a user logs in.
 * The API methods should be responsible for saving the log entries — not the client interface.
 
 
