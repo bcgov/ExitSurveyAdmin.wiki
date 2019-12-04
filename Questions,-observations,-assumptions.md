@@ -1,3 +1,7 @@
+# Existing system
+
+* What is the manual [mailing list export](https://github.com/bcgov/ExitSurveyAdmin/wiki/Exit-Survey-workflow)?
+
 # Access and user management
 
 ### [Login](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Access-and-user-management#questions)
