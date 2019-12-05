@@ -3,31 +3,13 @@
 * [Edit email schedule](#edit-email-schedule)
 * [Edit email template](#edit-email-template)
 * [Configure scheduled data import from CSV](#configure-scheduled-data-import-from-CSV)
-* [Configure scheduled email process](#configure-scheduled-email-process)
-
 
 ## Edit email schedule
 
-### Pre-conditions
+### Notes
 
-The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
-
-### Flow
-
-1. The user selects the "Edit email schedule" action.
-2. The user is presented an interface that allows them to select the frequency that emails are sent (e.g. weekly, daily, twice daily) and the time(s) of day the emails are sent (e.g. 10am, 3pm).
-3. The user clicks a button to confirm the desired email frequency.
-4. A success message is shown and the user is returned to the ESA configuration interface.
-
-### Post-conditions
-
-* The new time for the email has been saved to the database.
-* The next time the scheduled task is invoked, it will respect the scheduled time and send the emails only if it is being run at that time.
-
-### Observations / assumptions
-
-* The scheduled task sending the emails can send them all at once, once per day.
-* We should be able to re-run the task if necessary.
+* The scheduled task sending the emails can send them all at once, once per day, so we have no need to edit this.
+* We should, however, be able to re-run the task if necessary.
 
 
 ## Edit email template
@@ -76,10 +58,3 @@ The current user has successfully [[logged in to the ESA web interface|Use cases
 ### Notes
 
 The idea here would be that a user could edit which fields are pulled in, or add filters on what's pulled in, or maybe even adjust the reconciliation logic (?). But right now, Alan from the PSA determines what's in the CSV. For a minimum viable product, there is no requirement to edit any of these things.
-
-
-## Configure scheduled email process
-
-### Notes
-
-The main functionality we would want here is the ability to turn this on/off.
