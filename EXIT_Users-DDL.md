@@ -1,5 +1,3 @@
-## EXIT_Users DDL
-
 ````SQL
 CREATE TABLE EXIT_USERS (
 -- columns sourced from the CSV
