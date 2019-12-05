@@ -33,6 +33,8 @@ If the flow above has been successfully completed, the user is now logged-in and
 
 The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
 
+A valid admin will typically be a BC Stats or IT employee. However, we can initially keep this flexible.
+
 ### Flow
 
 1. The user navigates to the ESA admin interface.
@@ -49,7 +51,6 @@ The current user has successfully [[logged in to the ESA web interface|Use cases
 
 ### Questions
 
-* Who is a "valid" admin? BC Stats employees...?
 * What system are we searching employee data for? Is there an API?
 * What criteria do we want to search on? Employee number, employee name...?
 * Do we want to be able to "batch add"? (Probably not, extra effort)
