@@ -1,6 +1,6 @@
-This data review is limited to just the additional columns in the EXIT_Users table not found in the imported CSV.
+This data review is limited to just the additional columns in the [[EXIT_Users DDL]] not found in the imported CSV.
 
-A note about the (FL_*, DT_*) pairs - it appears that when ever a DT_* value is not null the corresponding FL_* is "YES".  The value of the 'flag' column is dubious as the same information is produced with a 'DT_* IS NOT NULL'.
+A note about the ( FL_* , DT_* ) pairs - it appears that when ever a DT_* value is not null the corresponding FL_* is "YES".  The value of the 'flag' column is dubious as the same information is produced with a 'DT_* IS NOT NULL'.
 
 ````
 DB_GOVEMAIL        13,833 unique out of 14,176 non null rows
