@@ -23,8 +23,7 @@
 
 * What will the scheduler be?
 * We need a detailed description of the reconciliation process and how it works.
-* Do we want to save the raw, un-parsed contents of the CSV to the database at all? (For debugging or tracking purposes?)
-
+* Where will the functionality to compress / archive / save to file system the .CSVs "live"? API? Scheduled task?
 
 ## Send email to exiting employees
 
@@ -60,6 +59,7 @@
 * The success or failure of the task has been logged to the ESA database.
 * If successful, the details of the appropriate employees have been updated, and the ESA database has been updated as necessary.
 
-### Questions
+### Observations / assumptions
 
-* What indicates that a survey is complete?
+* The CallWeb results are currently in a MySQL database that is connected to directly.
+* The "QComp" status indicates completion: 0 for incomplete, 1 for complete.
