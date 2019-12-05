@@ -1,4 +1,4 @@
 ## EXIT_Users
 
-- [[DDL]]
-- [[existing data review]]
+- [[EXIT_Users DDL]]
+- [[Existing data review]]
