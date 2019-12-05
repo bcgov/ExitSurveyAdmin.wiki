@@ -22,12 +22,12 @@ The current user has successfully [[logged in to the ESA web interface|Use cases
 ### Questions
 
 * How many users per page if we paginate?
-* What are the default filters we want, if any?
 
 ### Observations / assumptions
 
 * We could have some pre-set searches or filters based on the most common use cases.
-* This should probably be the default view when a user logs in.
+    * One common one: active users in fiscal year (i.e. those who have not completed the survey yet, existing this fiscal year)
+* It would be nice to let users specify conditions and not just matches (e.g. "greater than" on a date).
 
 
 ## Export exiting employee data
@@ -143,7 +143,3 @@ The current user has successfully [[logged in to the ESA web interface|Use cases
 
 * The email has been sent to the exiting employee in question.
 * The email has been logged, just as if it had been sent via the scheduled task [link].
-
-### Questions
-
-* What are the various kinds of emails?
