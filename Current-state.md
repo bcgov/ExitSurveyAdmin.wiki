@@ -42,7 +42,7 @@ The scheduled task will connect to CallWeb [how?] and retrieve the status of any
 
 # Exit Survey database
 
-The current Exit Survey database is a single table running on Oracle. Each row in the table is an exited employee (since 2006). The rows are created by the scheduled task.
+The current Exit Survey database is a single table called [[EXIT_Users]] running on Oracle. Each row in the table represents employee who is exiting for the i'th time.  The rows are created by the scheduled task.
 
 ## Data dictionary
 
