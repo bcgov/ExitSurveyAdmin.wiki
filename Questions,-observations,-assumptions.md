@@ -22,28 +22,12 @@
 * Do we want to be able to "batch add"? (Probably not, extra effort)
 * We will need to bootstrap / seed the system with some valid admin users. Who?
 
-### [Removing admins](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Access-and-user-management#observations--assumptions-1)
-
 # Configuration management
-
-### [Edit email schedule](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases:-Configuration-management#questions)
 
 ### [Edit email template](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases:-Configuration-management#questions-1)
 
 * Verify: do we want to send a sample email? Do we want to send it to all admins? Should it be filled-in with sample data?
 * Do we maybe want to have a "live preview" with some sample data?
-
-### [Configure scheduled data import from CSV](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases:-Configuration-management#configure-scheduled-data-import-from-csv)
-
-* **What configuration needs to be done here?**
-
-### [Configure automated queries](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases:-Configuration-management#configure-automated-queries)
-
-* **What configuration needs to be done here?**
-
-### [Configure scheduled email process](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases:-Configuration-management#configure-scheduled-email-process)
-
-* **What configuration needs to be done here?**
 
 # Target population actions
 
