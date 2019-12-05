@@ -21,10 +21,7 @@ If the flow above has been successfully completed, the user is now logged-in and
 
 ### Questions
 
-* What credentials are required?
-* Is there already a standard login screen?
-* Is there SSO for government apps?
-* What are best practices here for BC government apps?
+Tracked [here](https://github.com/bcgov/ExitSurveyAdmin/issues/9).
 
 
 ## Add an admin user
@@ -51,9 +48,7 @@ A valid admin will typically be a BC Stats or IT employee. However, we can initi
 
 ### Questions
 
-* What system are we searching employee data for? Is there an API?
-* What criteria do we want to search on? Employee number, employee name...?
-* Do we want to be able to "batch add"? (Probably not, extra effort)
+Tracked [here](https://github.com/bcgov/ExitSurveyAdmin/issues/10).
 
 ### Observations / assumptions
 
