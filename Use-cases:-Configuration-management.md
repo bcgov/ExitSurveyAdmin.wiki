@@ -3,7 +3,6 @@
 * [Edit email schedule](#edit-email-schedule)
 * [Edit email template](#edit-email-template)
 * [Configure scheduled data import from CSV](#configure-scheduled-data-import-from-CSV)
-* [Configure automated queries](#configure-automated-queries)
 * [Configure scheduled email process](#configure-scheduled-email-process)
 
 
@@ -74,32 +73,13 @@ The current user has successfully [[logged in to the ESA web interface|Use cases
 
 ## Configure scheduled data import from CSV
 
-### Pre-conditions
+### Notes
 
-The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
-
-### Flow
-
-[For discussion: What configuration needs to be done here?]
-
-
-## Configure automated queries
-
-### Pre-conditions
-
-The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
-
-### Flow
-
-[For discussion: What configuration needs to be done here?]
+The idea here would be that a user could edit which fields are pulled in, or add filters on what's pulled in, or maybe even adjust the reconciliation logic (?). But right now, Alan from the PSA determines what's in the CSV. For a minimum viable product, there is no requirement to edit any of these things.
 
 
 ## Configure scheduled email process
 
-### Pre-conditions
+### Notes
 
-The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
-
-### Flow
-
-[For discussion: What configuration needs to be done here?]
+The main functionality we would want here is the ability to turn this on/off.
