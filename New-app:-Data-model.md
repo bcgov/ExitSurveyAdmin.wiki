@@ -46,9 +46,27 @@ An exiting employee whose survey status needs to be maintained.
 | Email | String | |
 | Name | String | |
 | ... | ... | [More fields to come] |
-| Status | Enum | The employee status [enumeration to come] |
+| CurrentStatus | Enum | The employee status (see `EmployeeStatusEnumeration`) |
 | CreateTs | Datetime | Date employee was created in this table |
 | LastUpdateTs | Datetime | Date employee was last updated |
+
+
+# EmployeeStatusEnumeration
+
+| Code | Description |
+| :-- | :-- |
+| New | Newly-added. No email sent yet. The initial state for all employees. |
+| WelcomeEmailSent | First email sent. |
+| Reminder1Sent | First reminder sent. |
+| Reminder2Sent | Second reminder sent. |
+| SurveyComplete | Survey has been finished. A final state. |
+| SnailMailSent | Snail mail has been sent. A final state. |
+| NotExiting | This employee is not actually exiting. A final state. |
+| IneligibleOther | Other ineligibility reason. A final state. |
+| Declined | The employee has asked not to complete the survey. A final state. |
+
+[Any others?]
+
 
 
 # EmployeeTimelineEntry
@@ -67,9 +85,22 @@ A record of all the actions that have occurred to an employee.
 | :-- | :-- | :-- |
 | 🔑 Id | Long | Primary key for the entry |
 | 🔗 EmployeeId | String | FK to the [`Employee`](#employee) table |
-| ActionType | Enum | The type of action that occurred [enumeration to come] |
+| ActionType | Enum | The type of action that occurred (see `EmployeeActionTypeEnumeration`) |
 | Comment | String | The comment associated with the action (system-generated in most cases) |
 | CreateTs | Datetime | |
+
+
+# EmployeeActionTypeEnumeration
+
+| Code | Description |
+| :-- | :-- |
+| CreateFromCSV | The employee has been created by the CSV import task. |
+| CreateFromDataTransfer | The employee has been created via transfer from the old system. |
+| UpdateByAdmin | The employee has had one or more fields updated by an admin user. |
+| UpdateByTask | The employee has had one or more fields updated by the CSV import task. |
+| StatusChange | The employee has had their status changed (see `StatusEnumeration`). |
+| EmailSent | An email was sent. This will normally be immediately followed by a `StatusChange` entry. |
+| SurveyRetrieved | The survey value was retrieved. This will normally be immediately followed by a `StatusChange` entry. |
 
 
 # TaskLogEntry
@@ -83,10 +114,26 @@ The status of a particular run of a scheduled task.
 | Field | Type | Comments |
 | :-- | :-- | :-- |
 | 🔑 Id | Long | Primary key for the entry |
-| TaskType | Enum | The type of task that occurred [enumeration to come] |
-| TaskOutcome | Enum | Whether the task was successful or not [enumeration to come] |
+| TaskType | Enum | The type of task that occurred (see `TaskTypeEnumeration`) |
+| TaskOutcome | Enum | Whether the task was successful or not see `TaskOutcomeEnumeration` |
 | Comment | String | The comment associated with the action (system-generated); possibly any debugging information |
 | CreateTs | Datetime | |
+
+# TaskTypeEnumeration
+
+| Code | Description |
+| :-- | :-- |
+| ReconcileCSV | The task to reconcile the new CSV with the existing database. |
+| EmailUsers | The task to email employees. |
+| RetrieveSurveyStatus| The task to retrieve the survey completion statuses from CallWeb. |
+
+# TaskOutcomeEnumeration
+
+| Code | Description |
+| :-- | :-- |
+| Success | The task was successful, with no warnings. |
+| Warn | The task was successful, but there were some warning messages. |
+| Fail| The task failed before completing entirely. It may have been partially successful, but must be re-run to ensure a valid outcome. |
 
 
 # EmailTemplate
