@@ -21,7 +21,7 @@ DT_INACTIVE        min 2015-09-03    max 2019-01-10
 
 FL_UPDATED         yes, null
 
-DT_UPDATED         yes, null   
+DT_UPDATED         min 2009-10-13    max 2016-08-17
 
 DT_REMINDER        min 2009-10-13    max 2013-06-07
 
