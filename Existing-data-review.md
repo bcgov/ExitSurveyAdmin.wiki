@@ -52,19 +52,19 @@ FF_NOTES           null
 RC_ENTERED_ON      min 2009-10-13    max 2019-01-10
 
 RC_REPORTED_ON     null
-DT_SMAIL_REMINDER  null
-FL_SMAIL_STATUS    null
-DT_SMAIL_SENT      null
+DT_SMAIL_REMINDER  null  **
+FL_SMAIL_STATUS    null  **
+DT_SMAIL_SENT      null  **
 
-FF_DATE_SUBMITTED  2011-02-22, 2012-06-14, 2011-06-09, 2011-02-23
+FF_DATE_SUBMITTED  2011-02-22, 2012-06-14, 2011-06-09, 2011-02-23  **
 
-FL_PM1SENT         yes, null
-DT_PM1SENT         2011-05-25, null, 2011-06-03, 2011-05-10
+FL_PM1SENT         yes, null  **
+DT_PM1SENT         2011-05-25, null, 2011-06-03, 2011-05-10  **
 
-FL_PM2SENT         yes, null
-DT_PM2SENT         2011-06-09, 2011-05-10, null
+FL_PM2SENT         yes, null  **
+DT_PM2SENT         2011-06-09, 2011-05-10, null  **
 
-FF_ADDR_INCOMPLETE yes, null
+FF_ADDR_INCOMPLETE yes, null  **
 
 FL_REM1            yes, null
 DT_REM1            min 2013-06-18    max 2019-01-10
@@ -74,3 +74,5 @@ DT_REM2            min 2013-06-18    max 2019-01-10
 
 TELKEY             min 10001143      max 9999505
 ````
+
+** Columns not referenced in the legacy code
