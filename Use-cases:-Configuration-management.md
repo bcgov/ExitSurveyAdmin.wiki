@@ -46,6 +46,9 @@ The current user has successfully [[logged in to the ESA web interface|Use cases
     * Initial email
     * First reminder
     * Second reminder
+* Currently only two variables are used in these templates:
+    * Employee first name
+    * Employee user ID [telkey?]
 * A nice-to-have feature is the ability to add more templates in the future.
 * Another nice-to-have feature would be the ability to create rules around which template a user gets based on some rules about them.
 * Emails are sent as HTML. We can inject the text content edited via the user in this use case into the HTML "frame".
