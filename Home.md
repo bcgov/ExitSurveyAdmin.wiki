@@ -9,3 +9,5 @@ In-progress documentation of the Exit Survey Admin application rebuild.
 * [[Use cases|Use cases: Master list]]
 * [[Technical requirements]]
 * [[Functional requirements]]
+* [[Data model]]
+* [[API specification]]
