@@ -43,8 +43,40 @@ An exiting employee whose survey status needs to be maintained.
 | Field | Type | Comments |
 | :-- | :-- | :-- |
 | 🔑 EmployeeId | String | 6-digit employee Id |
-| Email | String | |
-| Name | String | |
+| *Empl_Rcd | String | ??? |
+| FirstName | String | |
+| LastName | String | |
+| BirthDate | Date | |
+| Gender | String | |
+| *Classification | String | |
+| Ministry | String | |
+| *DeptId_Desc | String | |
+| JobFunction | String | |
+| LocationCity | String | |
+| OriginalHireDate | Date | |
+| LastDayWorked | Date | |
+| *EffDt | Date | |
+| *Reason | String | |
+| Address1 | String | |
+| Address2 | String | |
+| City | String | |
+| Province | String | |
+| PostalCode | String | |
+| Phone | String | |
+| *AppointmentStatus | String | |
+| *Position | String | |
+| *Age | String | |
+| *LeaveDate | Date | |
+| *Service | String | |
+| *JobCode | String | |
+| *BackDated | String | |
+| *ExitCount | String | |
+| *AgeGroup2 | String | |
+| *ClassificationGroup | String | |
+| *ServiceGroupBCStats | String | |
+| *LocationGroup | String | |
+| GovernmentEmail | String | |
+| *MinType | String | |
 | ... | ... | [More fields to come] |
 | CurrentStatus | Enum | The employee status (see `EmployeeStatusEnumeration`) |
 | CreateTs | Datetime | Date employee was created in this table |
