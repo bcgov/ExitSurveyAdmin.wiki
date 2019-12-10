@@ -86,17 +86,17 @@ An exiting employee whose survey status needs to be maintained.
 
 # EmployeeStatusEnumeration
 
-| Code | Description |
-| :-- | :-- |
-| New | Newly-added. No email sent yet. The initial state for all employees. |
-| WelcomeEmailSent | First email sent. |
-| Reminder1Sent | First reminder sent. |
-| Reminder2Sent | Second reminder sent. |
-| SurveyComplete | Survey has been finished. A final state. |
-| SnailMailSent | Snail mail has been sent. A final state. |
-| NotExiting | This employee is not actually exiting. A final state. |
-| IneligibleOther | Other ineligibility reason. A final state. |
-| Declined | The employee has asked not to complete the survey. A final state. |
+| Code | State | Description |
+| :-- | :-- | :-- |
+| New | Initial | Newly-added. No email sent yet. The initial state for all employees. |
+| WelcomeEmailSent | InProgress | First email sent. |
+| Reminder1Sent | InProgress | First reminder sent. |
+| Reminder2Sent | InProgress | Second reminder sent. |
+| SurveyComplete | Final | Survey has been finished. |
+| SnailMailSent | Final | Snail mail has been sent. |
+| NotExiting | Final | This employee is not actually exiting. |
+| IneligibleOther | Final | Other ineligibility reason. |
+| Declined | Final | The employee has asked not to complete the survey. |
 
 [Any others?]
 
