@@ -1,1 +1,1 @@
-Mapping the data from the existing database to the new one.
+Mapping the data from the [[existing database|EXIT_Users DDL]] to the [[new one|Data model]].
