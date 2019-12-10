@@ -42,7 +42,8 @@ An exiting employee whose survey status needs to be maintained.
 
 | Field | Type | Comments |
 | :-- | :-- | :-- |
-| 🔑 EmployeeId | String | 6-digit employee Id |
+| 🔑 TelKey | String | The key for this employee's exit |
+| EmployeeId | String | 6-digit employee Id |
 | *Empl_Rcd | String | ??? |
 | FirstName | String | |
 | LastName | String | |
