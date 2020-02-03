@@ -36,9 +36,13 @@ The scheduled task will load the PSA exiting employee CSV and reconcile the data
 
 The scheduled task will determine [how? TBD] which employees in the Exit Survey database need to be sent an email invitiation (either initial or reminder) to the CallWeb survey app. [The task will also generate links to CallWeb? IDs?] [What formatting do the emails currently have? HTML? Text?] The task will then send the emails as appropriate. Editing the text of the emails requires [changing the task code? editing some local text documents?]
 
-# Loading data from CallWeb
+## Loading data from CallWeb
 
 The scheduled task will connect to CallWeb [how?] and retrieve the status of any users who have successfully completed a survey. If they have, it will update the Exit Survey database as appropriate. [Add more details on this process.]
+
+# Participation Reminders
+An extract (  [[EXIT Survey reminders]]  ) is manually run monthly to compose a list of active participants who have not yet completed the survey.
+
 
 # Exit Survey database
 
