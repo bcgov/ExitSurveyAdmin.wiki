@@ -6,7 +6,7 @@ Timelines are approximate estimates of development effort and are not meant to n
 
 The main goal of this stage is to refine and rationalize the existing database design.
 
-* New database — design and setup (see the proposed [data model](https://github.com/bcgov/ExitSurveyAdmin/wiki/Data-model) and [data mapping](https://github.com/bcgov/ExitSurveyAdmin/wiki/Data-mapping)
+* New database — design and setup (see the proposed [data model](https://github.com/bcgov/ExitSurveyAdmin/wiki/Data-model) and [data mapping](https://github.com/bcgov/ExitSurveyAdmin/wiki/Data-mapping))
 
 ### Timeline
 
