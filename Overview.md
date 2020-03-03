@@ -1,12 +1,14 @@
 The redevelopment of the Exit Survey App will proceed in stages, as outlined below. Where available, the scope items are linked to the use cases identified earlier. See also the [technical notes](https://github.com/bcgov/ExitSurveyAdmin/wiki/Technical-requirements) page.
 
-## Improve database
+Timelines are approximate estimates of development effort and are not meant to necessarily indicate deployment time targets.
+
+## Improved database (~2 weeks)
 
 The main goal of this stage is to refine and rationalize the existing database design.
 
 * New database — design and setup (see the proposed [data model](https://github.com/bcgov/ExitSurveyAdmin/wiki/Data-model) and [data mapping](https://github.com/bcgov/ExitSurveyAdmin/wiki/Data-mapping)
 
-## Replace existing scripts with API
+## Replace existing scripts with API (~3-4 weeks)
 
 The main goal of this stage is to take the existing scripts from their current state, which uses Visual Basic, to a REST-based API developed in .NET Core 3. See the [overall API specification](https://github.com/bcgov/ExitSurveyAdmin/wiki/API-specification).
 
@@ -14,7 +16,7 @@ The main goal of this stage is to take the existing scripts from their current s
 * [Reconcile PSA CSV with ESA database, including logging](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Scheduled-tasks#reconcile-psa-csv-with-esa-database)
 * [Receive exit survey results](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Scheduled-tasks#receive-exit-survey-results)
 
-## Basic interface
+## Basic interface (~3 weeks)
 
 The main goal of this stage is to offer a web-based self-serve interface into the data to allow end-user monitoring of employee status.
 
@@ -23,7 +25,7 @@ The main goal of this stage is to offer a web-based self-serve interface into th
 * [View and filter exiting employee list](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Target-population-actions#View-exiting-employee-list)
 * [Export exiting employee list](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Target-population-actions#Export-exiting-employee-data)
 
-## Interface enhancements
+## Interface enhancements (~2 weeks)
 
 The main goal of this stage would be to enhance the functionality of the front-end interface.
 
