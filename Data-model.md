@@ -7,7 +7,7 @@ In-progress data model for the new system.
 * `Ts` indicates a timestamp
 
 
-# User
+# AdminUser
 
 ### Motivation
 
