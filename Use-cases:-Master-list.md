@@ -1,14 +1,6 @@
 ### [[Access and user management|Use cases: Access and user management]]
 
 * [[Log in to the ESA web app|Use cases: Access and user management#log-in-to-the-esa-web-app]]
-* [[Add an admin user|Use cases: Access and user management#add-an-admin-user]]
-* [[Remove an admin user|Use cases: Access and user management#remove-an-admin-user]]
-
-### [[Configuration management|Use cases: Configuration management]]
-
-* [[Edit email schedule|Use cases: Configuration management#Edit-email-schedule]]
-* [[Edit email template|Use cases: Configuration management#Edit-email-template]]
-* [[Configure scheduled data import from CSV file|Use cases: Configuration management#Configure-scheduled-data-import-from-CSV]]
 
 ### [[Target population actions|Use cases: Target population actions]]
 
