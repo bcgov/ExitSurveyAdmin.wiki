@@ -5,25 +5,10 @@ Whenever the Exit Survey scheduled task is run, upon either success or error:
 * Send an email to all ESA app admins
 * Whenever the ESA scheduled task “touches” an employee record in the ESA app database, that should be logged to the employee’s “timeline” (see below)
 
-# ESA web app: admin user management
-
-There must be functionality permitting admin users to add and remove other admin users.
-
-* An ESA app admin can add [any other BCPSA employee?] as an admin
-* There can never be fewer than [2?] admins
-* A user cannot remove him/herself as an admin
-
 # ESA web app: app management interface
 
 There must be functionality permitting admin users to manage the logic of the application.
 
-* Edit the text of the various emails
-    * Emails to be sent:
-        * First email to a user
-        * Follow-up email to a user
-        * [What other emails must be sent?]
-    * When editing the text of the various emails, we will need placeholder variables for e.g. user name, link to CallWeb, etc.
-        * [What are these variables?]
 * Edit the frequency of the various emails
     * When is the first email sent? [Immediately?]
     * How long until any follow-up emails are sent?
@@ -60,13 +45,13 @@ The detail interface shows information about the exiting employee in question. I
     * [Employee address?]
     * [TBD]
 * [Button to manually send a reminder email to the employee?]
-* Button to toggle an employee as [inactive? better term?], allowing the admin user to also add a comment as to why the change is being made
+* Button to toggle an employee as inactive, allowing the admin user to also add a comment as to why the change is being made
     * This will prevent the scheduled task from sending any emails to the employee while the employee is marked inactive
 
 # ESA web app: authentication
 
-The system will link in with [TBD?] to perform all user authentication. 
+The system will link in with Keycloak to perform all user authentication. 
 
 # One-time ETL
 
-There will need to be a script that does a one-off extract/transform/load from the existing ESA database to the new database. [Will Robin take care of this?] 
+This is out of scope.
