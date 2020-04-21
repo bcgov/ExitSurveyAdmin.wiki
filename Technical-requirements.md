@@ -8,9 +8,6 @@
 * The front-end code will be written in TypeScript (create-react-app framework).
 * The scheduled task will be written in a scripting language, currently expected to be Python.
 
-## Code style
-
-[TBD]
 
 ## Code structure
 
@@ -26,8 +23,8 @@ The code is in the [current repository](https://github.com/bcgov/ExitSurveyAdmin
 
 ## Identity management
 
-[TBD]
+Keycloak will be used for all user access management.
 
 ## Database
 
-The database will use Microsoft SQL Server [v?].
+The database will use Microsoft SQL Server.
