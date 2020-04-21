@@ -29,7 +29,6 @@ The main goal of this stage is to take the existing scripts from their current s
 The main goal of this stage is to offer a web-based self-serve interface into the data to allow end-user monitoring of employee status.
 
 * [Login to web interface](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Access-and-user-management#log-in-to-the-esa-web-app)
-* User administration ([add](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Access-and-user-management#add-an-admin-user) or [remove](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Access-and-user-management#remove-an-admin-user) users)
 * [View and filter exiting employee list](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Target-population-actions#View-exiting-employee-list)
 * [Export exiting employee list](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Target-population-actions#Export-exiting-employee-data)
 
@@ -41,7 +40,7 @@ The main goal of this stage is to offer a web-based self-serve interface into th
 
 The main goal of this stage would be to enhance the functionality of the front-end interface.
 
-* [Scheduled script status monitoring](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Monitoring-and-health-checks#monitor-scheduled-tasks))
+* [Scheduled script status monitoring](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Monitoring-and-health-checks#monitor-scheduled-tasks)
 * [View exiting employee status detail](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Target-population-actions#View-exiting-employee-status-detail)
 * [Edit exiting employee data](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Target-population-actions#Edit-exiting-employee-data)
 * [Add comment to exiting employee detail](https://github.com/bcgov/ExitSurveyAdmin/wiki/Use-cases%3A-Target-population-actions#Add-a-comment-to-an-employee-status)
