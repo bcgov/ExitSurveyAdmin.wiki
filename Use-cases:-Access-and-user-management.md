@@ -26,58 +26,9 @@ Tracked [here](https://github.com/bcgov/ExitSurveyAdmin/issues/9).
 
 ## Add an admin user
 
-### Pre-conditions
-
-The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
-
-A valid admin will typically be a BC Stats or IT employee. However, we can initially keep this flexible.
-
-### Flow
-
-1. The user navigates to the ESA admin interface.
-2. The user selects the "Add admin" action.
-3. The user is presented with a search interface, where they can search all valid possible admin users who do not already exist in the system.
-4. The user enters search criteria and submits the criteria.
-5. The user is presented with a list of all employees matching the criteria.
-6. The user selects a single employee and clicks a button to add them as a valid admin user.
-7. A success message is shown and the user is redirected to the ESA admin interface.
-
-### Post-conditions
-
-* The newly-added admin user is able to log in to the application and has all privileges associated with admin users.
-
-### Questions
-
-Tracked [here](https://github.com/bcgov/ExitSurveyAdmin/issues/10).
-
-### Observations / assumptions
-
-* We will need to bootstrap / seed the system with some valid admin users.
+This is done via Keycloak.
 
 
 ## Remove an admin user
 
-### Pre-conditions
-
-The current user has successfully [[logged in to the ESA web interface|Use cases: Access and user management#log-in-to-the-ESA-web-app]].
-
-### Flow
-
-1. The user navigates to the ESA admin interface.
-2. The user selects the "Manage admins" action.
-3. The user is presented with a list of all admins in the system. The list may be sorted by various criteria (employee ID, email, name).
-4. The user finds the admin whose access they would like to revoke, then selects the respective "Remove access" action.
-5. The user is prompted to ensure they would like to proceed with revoking this user's access.
-6. The user verifies their action.
-7. A success message is shown and the user is returned to the "Manage admins" screen.
-
-### Post-conditions
-
-* The user whose access has been revoked can no longer log into the ESA web app.
-* There are at least two admin users in the system.
-
-### Observations / assumptions
-
-* We assume that the list of all admins in the system is short enough that we don't need to worry about such things as pagination.
-* A user should not be able to revoke their own access.
-* If there are only two admin users left in the system (i.e. the currently-logged-in user and one other), the last-but-one user cannot be removed. (This helps prevent the logged-in user from locking out everyone else but their own account.)
+This is done via Keycloak.
